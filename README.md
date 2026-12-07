@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GameZone – webbshop i vanilla JavaScript
 
 En webbshop byggd med HTML, CSS och JavaScript, utan ramverk.
@@ -19,3 +20,6 @@ HTML, CSS (flexbox och grid), JavaScript (DOM, events, array-metoder, ES-moduler
 
 ## Live
 [Länk kommer här]
+=======
+# webshop-vanilla
+>>>>>>> ee31072a0d3fd6181d1ae7053a294842528c477a
